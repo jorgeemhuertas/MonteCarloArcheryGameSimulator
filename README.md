@@ -79,7 +79,7 @@ For the proper functioning of the application it is recommended the next prerequ
 ## **Authors**
 
 - [@danieltorrez29](https://github.com/danieltorrez29)
-- [@JorgeEdilMz](https://github.com/jorgeemhuertas)
+- [@jorgeemhuertas](https://github.com/jorgeemhuertas)
 
 See also the list of [contributors](https://github.com/danieltorrez29/MonteCarloArcheryGameSimulator/graphs/contributors) who participated in this project.
 
